@@ -1,0 +1,206 @@
+{
+  "question": "How big is the Veloria e-cargo bike market, who are the competitors, and what are the main risks?",
+  "status": "completed",
+  "stop_reason": "",
+  "report_markdown": "# Briefing: How big is the Veloria e-cargo bike market, who are the competitors, and what are the main risks?\n\n## Executive summary\n\nThe base-case forecast projects Veloria e-cargo bike sales of about 78,000 units in 2031 [1]. Kestrel Haul holds roughly 31 percent market share and focuses on three-wheel fleet models [3]. Key risks for the Veloria e-cargo market include the possible end of the Ashmont purchase grant in 2028, rising battery cell prices, and the shortage of repair capacity [4].\n\n## What is the size of the Veloria e-cargo bike market in units sold, its sales growth and its forecast?\n\nThe base-case forecast projects Veloria e-cargo bike sales of about 78,000 units in 2031 [1]. The Veloria e-cargo bike market reached an estimated 41,000 units sold in 2026, worth about 132 million veloria crowns [2]. Unit sales grew 23 percent compared with 2025 [2]. In this scenario, commercial fleets keep a share of roughly 60 percent of units [1].\n\n## Who are the main competitors in the Veloria e-cargo bike market and what market share do they hold?\n\nKestrel Haul holds roughly 31 percent market share and focuses on three-wheel fleet models [3]. Ordo Cycles holds about 22 percent share and leads the household segment with lighter two-wheel bikes [3].\n\n## What are the main risks and headwinds for the Veloria e-cargo bike market?\n\nKey risks for the Veloria e-cargo market include the possible end of the Ashmont purchase grant in 2028, rising battery cell prices, and the shortage of repair capacity [4].\n\n## Sources\n\n1. [B15] Five-Year Outlook\n2. [B01] Veloria E-Cargo Bike Market Size 2026\n3. [B03] Competitive Landscape\n4. [B14] Market Risks and Headwinds\n",
+  "sub_questions": [
+    "What is the size of the Veloria e-cargo bike market in units sold, its sales growth and its forecast?",
+    "Who are the main competitors in the Veloria e-cargo bike market and what market share do they hold?",
+    "What are the main risks and headwinds for the Veloria e-cargo bike market?"
+  ],
+  "metrics": {
+    "steps": 8,
+    "revisions": 1,
+    "evidence_items": 7,
+    "sources_cited": 4,
+    "first_draft_citation_coverage": 0.9167,
+    "first_draft_unsupported_rate": 0.1667,
+    "final_citation_coverage": 1.0,
+    "final_unsupported_rate": 0.0,
+    "final_claims": 10
+  },
+  "usage": {
+    "llm_calls": 6,
+    "input_tokens": 2493,
+    "output_tokens": 1127,
+    "total_tokens": 3620,
+    "cost_usd": 0.0,
+    "reference_model": "claude-sonnet-5-5",
+    "reference_cost_usd": 0.016256,
+    "by_agent": {
+      "planner": {
+        "calls": 1,
+        "input_tokens": 71,
+        "output_tokens": 77,
+        "cost_usd": 0.0
+      },
+      "researcher": {
+        "calls": 3,
+        "input_tokens": 1243,
+        "output_tokens": 247,
+        "cost_usd": 0.0
+      },
+      "writer": {
+        "calls": 2,
+        "input_tokens": 1179,
+        "output_tokens": 803,
+        "cost_usd": 0.0
+      }
+    }
+  },
+  "trace": [
+    {
+      "step": 1,
+      "t_ms": 0.01,
+      "agent": "orchestrator",
+      "action": "start",
+      "question": "How big is the Veloria e-cargo bike market, who are the competitors, and what are the main risks?",
+      "llm": "scripted",
+      "guardrails": {
+        "max_steps": 30,
+        "max_revisions": 2,
+        "max_research_retries": 1,
+        "timeout_s": 60.0,
+        "max_total_tokens": 200000
+      }
+    },
+    {
+      "step": 2,
+      "t_ms": 4.25,
+      "agent": "planner",
+      "action": "run",
+      "duration_ms": 4.23,
+      "sub_questions": [
+        "What is the size of the Veloria e-cargo bike market in units sold, its sales growth and its forecast?",
+        "Who are the main competitors in the Veloria e-cargo bike market and what market share do they hold?",
+        "What are the main risks and headwinds for the Veloria e-cargo bike market?"
+      ],
+      "input_tokens": 71,
+      "output_tokens": 77
+    },
+    {
+      "step": 3,
+      "t_ms": 4.53,
+      "agent": "researcher",
+      "action": "run",
+      "duration_ms": 0.27,
+      "sub_question_index": 0,
+      "retry": false,
+      "retrieved": [
+        "B01",
+        "B15",
+        "B14"
+      ],
+      "evidence": [
+        "E1.1:B15",
+        "E1.2:B01",
+        "E1.3:B01",
+        "E1.4:B15"
+      ],
+      "input_tokens": 405,
+      "output_tokens": 122
+    },
+    {
+      "step": 4,
+      "t_ms": 4.73,
+      "agent": "researcher",
+      "action": "run",
+      "duration_ms": 0.2,
+      "sub_question_index": 1,
+      "retry": false,
+      "retrieved": [
+        "B03",
+        "B14",
+        "B01"
+      ],
+      "evidence": [
+        "E2.1:B03",
+        "E2.2:B03"
+      ],
+      "input_tokens": 442,
+      "output_tokens": 70
+    },
+    {
+      "step": 5,
+      "t_ms": 4.93,
+      "agent": "researcher",
+      "action": "run",
+      "duration_ms": 0.19,
+      "sub_question_index": 2,
+      "retry": false,
+      "retrieved": [
+        "B14",
+        "B12",
+        "B01"
+      ],
+      "evidence": [
+        "E3.1:B14"
+      ],
+      "input_tokens": 396,
+      "output_tokens": 55
+    },
+    {
+      "step": 6,
+      "t_ms": 5.06,
+      "agent": "writer",
+      "action": "run",
+      "duration_ms": 0.12,
+      "revision": 0,
+      "chars": 1846,
+      "input_tokens": 552,
+      "output_tokens": 423
+    },
+    {
+      "step": 7,
+      "t_ms": 5.61,
+      "agent": "critic",
+      "action": "run",
+      "duration_ms": 0.55,
+      "passed": false,
+      "claims": 12,
+      "flagged": 2,
+      "gaps": [],
+      "citation_coverage": 0.917
+    },
+    {
+      "step": 8,
+      "t_ms": 5.67,
+      "agent": "writer",
+      "action": "run",
+      "duration_ms": 0.06,
+      "revision": 1,
+      "chars": 1674,
+      "fixing": 2,
+      "input_tokens": 627,
+      "output_tokens": 380
+    },
+    {
+      "step": 9,
+      "t_ms": 6.03,
+      "agent": "critic",
+      "action": "run",
+      "duration_ms": 0.35,
+      "passed": true,
+      "claims": 10,
+      "flagged": 0,
+      "gaps": [],
+      "citation_coverage": 1.0
+    },
+    {
+      "step": 10,
+      "t_ms": 6.05,
+      "agent": "orchestrator",
+      "action": "finish",
+      "status": "completed",
+      "steps": 8,
+      "revisions": 1,
+      "evidence_items": 7,
+      "sources_cited": 4,
+      "first_draft_citation_coverage": 0.9167,
+      "first_draft_unsupported_rate": 0.1667,
+      "final_citation_coverage": 1.0,
+      "final_unsupported_rate": 0.0,
+      "final_claims": 10
+    }
+  ]
+}

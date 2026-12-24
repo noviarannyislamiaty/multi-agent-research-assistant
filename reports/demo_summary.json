@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "steps": 8,
+  "revisions": 1,
+  "evidence_items": 7,
+  "sources_cited": 4,
+  "first_draft_citation_coverage": 0.9167,
+  "first_draft_unsupported_rate": 0.1667,
+  "final_citation_coverage": 1.0,
+  "final_unsupported_rate": 0.0,
+  "final_claims": 10,
+  "usage": {
+    "llm_calls": 6,
+    "total_tokens": 3620,
+    "cost_usd": 0.0,
+    "reference_cost_usd": 0.016256
+  }
+}

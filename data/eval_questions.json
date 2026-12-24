@@ -1,0 +1,12 @@
+[
+  {"id": "Q1", "question": "How big is the Veloria e-cargo bike market and how fast is it growing?", "relevant": ["B01", "B15"]},
+  {"id": "Q2", "question": "Who are the main competitors and what are their market shares?", "relevant": ["B03"]},
+  {"id": "Q3", "question": "What do subscriptions and bikes cost, and how popular are subscription plans?", "relevant": ["B02", "B15"]},
+  {"id": "Q4", "question": "Which regulations and city policies affect commercial e-cargo fleets?", "relevant": ["B04", "B05"]},
+  {"id": "Q5", "question": "What are the main risks for the market and the maintenance bottlenecks?", "relevant": ["B14", "B09"]},
+  {"id": "Q6", "question": "How does battery range and swapping affect fleet operations?", "relevant": ["B06"]},
+  {"id": "Q7", "question": "What do fleet managers care about when buying, and why do delivery operators adopt e-cargo bikes?", "relevant": ["B07", "B08"]},
+  {"id": "Q8", "question": "How dependent is the market on imports and what are the supply lead times?", "relevant": ["B10"]},
+  {"id": "Q9", "question": "What financing, leasing and insurance options exist for e-cargo fleets?", "relevant": ["B11", "B12"]},
+  {"id": "Q10", "question": "What charging and depot infrastructure do fleets rely on?", "relevant": ["B13"]}
+]
